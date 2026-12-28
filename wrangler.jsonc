@@ -1,0 +1,8 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "divvy",
+  "compatibility_date": "2026-12-28",
+  "observability": { "enabled": true },
+  "assets": { "directory": "public" },
+  "routes": [{ "pattern": "divvy.varunkumar.dev", "custom_domain": true }]
+}

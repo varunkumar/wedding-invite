@@ -26,3 +26,6 @@ The source code is available [here](https://github.com/varunkumar/wedding-invite
 -- [Varun](http://www.varunkumar.me)
 
 Last Modified: Fri Mar 22 01:50:36 IST 2014
+## Deployment
+
+Cloudflare Workers static assets. Run `npx wrangler deploy`.
