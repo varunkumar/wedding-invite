@@ -2,7 +2,7 @@ var heartsLeft, heartsRight;
 
 $(document).ready(function() {
   // Smooth scrolling
-  $('a[href^=#]').on("click", function() {
+  $('a[href^="#"]').on("click", function() {
     var t = $(this.hash);
     var t = t.length && t || $('[name=' + this.hash.slice(1) + ']');
     if (t.length) {
